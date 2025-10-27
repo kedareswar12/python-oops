@@ -4,6 +4,7 @@ class Atm:
     self.pin = ""
     self.balance = 0
     self.menu()
+    print(id(self))
   
   def menu(self):
     user_input = input("Hi Welcome to the Atm "
